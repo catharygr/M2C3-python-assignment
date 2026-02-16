@@ -48,3 +48,13 @@ print(interpolation)
 
 # Exercise 9: Print “hello world”
 print("hello world")
+
+# Extra ejercicio: Además necesito que me crees una cadena que contenga la palabra "Hola". Usando la palabra clave en el método de búsqueda o el índice, busque y seleccione "Hola" en su cadena. Y usando la función de reemplazo, reemplace "Hola" en su cadena con "adiós".
+
+cadena = "Hola profesor Carlos"
+indice_hola = cadena.find("Hola")
+seleccionar_hola = cadena[indice_hola: indice_hola + 4]
+print(seleccionar_hola)
+
+nuevo_reemplazo = cadena.replace("Hola", "Adiós")
+print(nuevo_reemplazo)
